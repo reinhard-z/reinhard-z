@@ -1,10 +1,10 @@
 Senior software engineer and technical lead in Zurich, with 10+ years in healthcare and enterprise software. I build web applications and production systems, mostly with React, TypeScript, Java and Node.js, and have led a six-person engineering team. My focus is on performance, reliability and observability in production.
 
-In my own time I build AI and robotics prototypes.
-
 More about my work: **[mrza.ch](https://mrza.ch)**
 
 ## Personal projects
+
+In my own time I build AI and robotics prototypes.
 
 - **[Lighthouse Audit](https://github.com/reinhard-z/lighthouse-audit)**: a remote MCP server that lets ChatGPT or another MCP client run a Lighthouse audit of a public web page. Live at [audit.mrza.ch](https://audit.mrza.ch).
 - **[Jev Driver](https://github.com/reinhard-z/vision-jev)**: a browser game where Jev, a fast classification model, drives a car in real time. It made the expected call in 151 of 156 test scenarios. Play it at [drive.mrza.ch](https://drive.mrza.ch).
