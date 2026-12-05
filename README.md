@@ -1,4 +1,6 @@
-Senior software engineer and technical lead in Zurich, with 10+ years in healthcare and enterprise software. I build web applications and production systems, mostly with React, TypeScript, Java and Node.js.
+Senior software engineer and technical lead in Zurich, with 10+ years in healthcare and enterprise software. I build web applications and production systems, mostly with React, TypeScript, Java and Node.js, and have led a six-person engineering team. My focus is on performance, reliability and observability in production.
+
+In my own time I build AI and robotics prototypes.
 
 More about my work: **[mrza.ch](https://mrza.ch)**
 
