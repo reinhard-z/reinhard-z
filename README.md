@@ -8,7 +8,8 @@ More about my work: **[mrza.ch](https://mrza.ch)**
 - **Backend and APIs:** Node.js, Java, C#/.NET, REST, GraphQL, WebSockets and server-sent events
 - **Data:** PostgreSQL, Oracle, SQL Server
 - **Delivery and operations:** Docker, Kubernetes with Argo CD, CI/CD, Grafana, AWS
-- **AI:** OpenAI API, MCP, agentic workflows with deterministic validation
+- **Security:** vulnerability remediation, security audits, 2FA and passkeys
+- **AI:** Claude Agent SDK, OpenAI API, MCP, agentic workflows with deterministic validation
 
 ## Personal projects
 
