@@ -1,6 +1,14 @@
-Senior software engineer and technical lead in Zurich, with 10+ years in healthcare and enterprise software. I build web applications and production systems, mostly with React, TypeScript, Java and Node.js, and have led a six-person engineering team. My focus is on performance, reliability and observability in production.
+Senior software engineer and technical lead in Zurich, with 10+ years in healthcare and enterprise software. I build web applications and production systems end to end, and have led a six-person engineering team. My focus is on performance, reliability and observability in production.
 
 More about my work: **[mrza.ch](https://mrza.ch)**
+
+## What I work with
+
+- **Frontend:** TypeScript, React, Redux, XState, Next.js
+- **Backend and APIs:** Node.js, Java, C#/.NET, REST, GraphQL, WebSockets and server-sent events
+- **Data:** PostgreSQL, Oracle, SQL Server
+- **Delivery and operations:** Docker, Kubernetes with Argo CD, CI/CD, Grafana, AWS
+- **AI:** OpenAI API, MCP, agentic workflows with deterministic validation
 
 ## Personal projects
 
