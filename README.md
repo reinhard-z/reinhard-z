@@ -1,15 +1,17 @@
-Senior software engineer and technical lead in Zurich, with 10+ years in healthcare and enterprise software. I build web applications and production systems end to end, and have led a six-person engineering team. My focus is on performance, reliability and observability in production.
+**Production-grade AI engineering and security.**
+
+Senior engineer and technical lead in Zurich. Shipping software since 2010, including systems Swiss hospitals rely on every day. Now working on AI agents and security.
 
 More about my work: **[mrza.ch](https://mrza.ch)**
 
 ## What I work with
 
+- **AI:** coding agents, Claude Agent SDK, MCP, OpenAI API
+- **Security:** security audits, vulnerability remediation, data protection
 - **Frontend:** TypeScript, React, Redux, XState, Next.js
 - **Backend and APIs:** Node.js, Java, C#/.NET, REST, GraphQL, WebSockets and server-sent events
 - **Data:** PostgreSQL, Oracle, SQL Server
 - **Delivery and operations:** Docker, Kubernetes with Argo CD, CI/CD, Grafana, AWS
-- **Security:** security audits, vulnerability remediation, data protection
-- **AI:** Claude Agent SDK, OpenAI API, MCP, agentic workflows with deterministic validation
 
 ## Personal projects
 
